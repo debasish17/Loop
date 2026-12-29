@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loop — Social-Media Toolbox</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex justify-center">
+  <div id="app" class="w-full max-w-[390px] min-h-screen bg-slate-900 border-x border-slate-800 flex flex-col relative">
+    <!-- Top Header -->
+    <header class="px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-slate-900/95 sticky top-0 z-20">
+      <div class="flex items-center gap-2">
+        <div class="w-7 h-7 rounded-lg bg-indigo-500 flex items-center justify-center font-bold text-sm text-white">L</div>
+        <span class="font-semibold tracking-tight text-base">Loop</span>
+      </div>
+      <span class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">
+        Simulated data
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="flex-1 overflow-y-auto p-4 pb-24 space-y-4">
+      <div class="text-sm text-slate-400">Loading Loop...</div>
+    </main>
+
+    <!-- Single Bottom Navigation Bar -->
+    <nav class="fixed bottom-0 w-full max-w-[390px] bg-slate-900/95 backdrop-blur border-t border-slate-800 grid grid-cols-5 text-[11px] z-20">
+      <button data-tab="studio" class="nav-btn py-2.5 flex flex-col items-center gap-0.5 text-indigo-400 font-medium">
+        <span>Studio</span>
+      </button>
+      <button data-tab="publish" class="nav-btn py-2.5 flex flex-col items-center gap-0.5 text-slate-400">
+        <span>Publish</span>
+      </button>
+      <button data-tab="pulse" class="nav-btn py-2.5 flex flex-col items-center gap-0.5 text-slate-400">
+        <span>Pulse</span>
+      </button>
+      <button data-tab="dashboard" class="nav-btn py-2.5 flex flex-col items-center gap-0.5 text-slate-400">
+        <span>Dashboard</span>
+      </button>
+      <button data-tab="coach" class="nav-btn py-2.5 flex flex-col items-center gap-0.5 text-slate-400">
+        <span>Coach</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
